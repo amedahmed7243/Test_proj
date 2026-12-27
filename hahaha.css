@@ -1,0 +1,14 @@
+/*
+    * ist der Universalelektor, d.h. alle Elemente werden ausgewählt
+    ::before und ::after sind sog. Pseudoelemente
+*/
+*, ::after, ::before {
+    box-sizing: border-box;
+}
+ 
+body {
+    margin: 0; /*Außenabstand */
+    padding: 0; /* Innenabstand */
+   /* font-family: bahnschrift, sans-serif,Arial;*/
+}
+ 
